@@ -1,0 +1,10 @@
+[dotenv@17.3.1] injecting env (0) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+Starting Discord Bot for Target Monitoring...
+Target ID: FAKE_TARGET
+Update Channel/User ID: FAKE_UPDATE
+Connecting to Discord Gateway...
+WebSocket connection opened.
+Received Hello (op: 10). Starting heartbeats every 41250ms.
+Sending Identify payload (op: 2)...
+WebSocket closed with code 4004 and reason: Authentication failed.
+Unrecoverable close code. Not reconnecting.
